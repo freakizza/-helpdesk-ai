@@ -1,0 +1,91 @@
+request,category
+"My laptop randomly shuts down when I open multiple applications.",Technology
+"My desktop computer takes nearly ten minutes to start up.",Technology
+"My computer screen freezes whenever I open video editing software.",Technology
+"My laptop fan runs loudly even when I am not using any programs.",Technology
+"My computer keeps restarting without warning during work.",Technology
+"My keyboard randomly stops responding while I am typing.",Technology
+"My computer is running extremely slowly after the latest update.",Technology
+"My monitor displays a black screen even though the computer is powered on.",Technology
+"My laptop battery drains completely within an hour.",Technology
+"My computer crashes whenever I try to download large files.",Technology
+"My Wi-Fi connection keeps disconnecting on my desktop computer.",Technology
+"My laptop overheats and becomes very slow after a few minutes.",Technology
+"My computer displays an error message every time I open a browser.",Technology
+"My mouse cursor freezes and jumps around the screen.",Technology
+"My computer does not recognize my external hard drive.",Technology
+"My desktop makes clicking noises and sometimes fails to boot.",Technology
+"My laptop screen flickers whenever I adjust the brightness.",Technology
+"My applications take a long time to load and frequently become unresponsive.",Technology
+"My computer shows a blue screen several times throughout the day.",Technology
+"My printer is connected but my computer cannot detect it.",Technology
+"My laptop suddenly lost all sound output.",Technology
+"My computer storage is almost full even after deleting unnecessary files.",Technology
+"My desktop crashes whenever I launch online games.",Technology
+"My webcam is not working during video conferences.",Technology
+"My laptop will not connect to my wireless headphones.",Technology
+"My computer keeps displaying a low memory warning.",Technology
+"My operating system update has been stuck at 75 percent for hours.",Technology
+"My laptop touchpad stopped working after restarting the device.",Technology
+"My computer takes several minutes to respond when opening folders.",Technology
+"My desktop monitor randomly loses its signal during normal use.",Technology
+"I was charged twice for my monthly subscription this month.",Billing
+"My latest invoice shows an amount higher than my usual monthly bill.",Billing
+"I canceled my subscription but I am still being charged.",Billing
+"I would like a refund for a payment made by mistake.",Billing
+"My credit card payment was declined even though I have sufficient funds.",Billing
+"I have not received an invoice for my recent purchase.",Billing
+"My account shows an outstanding balance even though I already paid.",Billing
+"I was charged for a subscription that I do not remember purchasing.",Billing
+"My promotional discount was not applied to my latest invoice.",Billing
+"I need a copy of my payment receipt for last month's transaction.",Billing
+"My refund was approved two weeks ago but has not arrived.",Billing
+"I noticed an unexpected service fee on my latest statement.",Billing
+"My monthly subscription price increased without any notification.",Billing
+"I accidentally purchased the annual plan instead of the monthly plan.",Billing
+"My payment appears twice in my bank statement but only once in my account.",Billing
+"I need to update the billing address shown on my invoices.",Billing
+"My invoice contains incorrect tax information.",Billing
+"I was charged after my free trial ended, and I thought I had canceled it.",Billing
+"My bank shows a successful payment, but your system says the payment failed.",Billing
+"I would like to know when my next subscription payment is due.",Billing
+"My refund amount is smaller than the amount I originally paid.",Billing
+"I cannot download my invoice from the billing dashboard.",Billing
+"My company needs an itemized invoice for our recent subscription renewal.",Billing
+"I received a payment reminder even though my account is fully paid.",Billing
+"My subscription renewal was processed earlier than expected.",Billing
+"I need help removing an expired credit card from my billing profile.",Billing
+"I was charged in a different currency than the one displayed during checkout.",Billing
+"My discount code worked at checkout but disappeared from the final invoice.",Billing
+"I accidentally made two purchases and would like one refunded.",Billing
+"My payment method was charged, but I never received an order confirmation.",Billing
+"I forgot my password and cannot sign in to my account.",Account Access
+"I am not receiving the password reset email.",Account Access
+"My account was locked after several unsuccessful login attempts.",Account Access
+"I changed my phone number and can no longer complete two-factor authentication.",Account Access
+"I keep getting an invalid username or password message even though my details are correct.",Account Access
+"I need help recovering access to an account linked to an old email address.",Account Access
+"My authentication app is generating codes that the login page does not accept.",Account Access
+"I accidentally disabled my account and need help restoring it.",Account Access
+"I cannot sign in because my account verification code never arrives.",Account Access
+"I want to change the email address associated with my account.",Account Access
+"My account keeps signing me out whenever I refresh the page.",Account Access
+"I received a notification that my password was changed, but I did not change it.",Account Access
+"I am unable to access my account after getting a new phone.",Account Access
+"The login page keeps returning me to the sign-in screen after I enter my credentials.",Account Access
+"I no longer have access to the recovery email linked to my account.",Account Access
+"My account is temporarily suspended, and I do not know why.",Account Access
+"I need assistance setting up two-factor authentication for my account.",Account Access
+"I entered the wrong email address when creating my account and cannot verify it.",Account Access
+"My password reset link says it has expired even though I just received it.",Account Access
+"I cannot remember my username and need help locating my account.",Account Access
+"My account verification link is not working when I click it.",Account Access
+"I am unable to sign in from my new laptop even though my password works on my phone.",Account Access
+"My login attempt keeps triggering an unexpected security verification check.",Account Access
+"I need to recover my account after losing access to my registered phone.",Account Access
+"I accidentally created two accounts and want to regain access to my original one.",Account Access
+"The system says my email address is not registered when I try to sign in.",Account Access
+"I am stuck in a password reset loop and cannot access my dashboard.",Account Access
+"My account was deactivated after a long period of inactivity, and I want to reactivate it.",Account Access
+"I cannot complete account verification because the verification code keeps expiring.",Account Access
+"I want to update my login credentials but cannot access the account settings.",Account Access
